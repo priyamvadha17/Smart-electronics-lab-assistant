@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Electronics Learning Assistant</title>
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+
+<style>
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0f4c81,#3a86ff);
+margin:0;
+padding:0;
+text-align:center;
+color:#333;
+}
+
+/* Header */
+
+.header{
+background:white;
+padding:20px;
+box-shadow:0 3px 8px rgba(0,0,0,0.15);
+}
+
+.logo{
+width:70px;
+margin-bottom:10px;
+}
+
+h1{
+margin:5px;
+color:#0f4c81;
+}
+
+.subtitle{
+color:#555;
+}
+
+/* Cards */
+
+.card{
+background:white;
+padding:25px;
+margin:25px auto;
+width:420px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+transition:transform 0.2s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* Scanner */
+
+#reader{
+margin:auto;
+border-radius:12px;
+overflow:hidden;
+}
+
+/* Buttons */
+
+button{
+padding:10px 18px;
+background:#1e6dfb;
+color:white;
+border:none;
+border-radius:8px;
+font-size:15px;
+cursor:pointer;
+transition:0.2s;
+}
+
+button:hover{
+background:#0f4cdb;
+transform:scale(1.05);
+}
+
+/* Inputs */
+
+select,input{
+padding:8px;
+border-radius:6px;
+border:1px solid #ccc;
+margin:5px;
+}
+
+/* Images */
+
+img{
+border-radius:10px;
+margin:10px 0;
+max-width:100%;
+}
+
+/* Divider */
+
+hr{
+width:60%;
+border:none;
+height:1px;
+background:#ddd;
+margin:30px auto;
+}
+
+/* Footer */
+
+footer{
+margin-top:40px;
+color:white;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="header">
+
+<img class="logo" src="https://cdn-icons-png.flaticon.com/512/3659/3659898.png">
+
+<h1>Electronics Learning Assistant</h1>
+
+<p class="subtitle">Scan electronic components to learn about them instantly</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Scan Component QR Code</h2>
+
+<div id="reader" style="width:300px;margin:auto;"></div>
+
+</div>
+
+
+<div id="result"></div>
+
+
+<hr>
+
+
+<div class="card">
+
+<h2>Compare Components</h2>
+
+<select id="comp1"></select>
+<select id="comp2"></select>
+
+<br><br>
+
+<button onclick="compareComponents()">Compare</button>
+
+<div id="compareResult"></div>
+
+</div>
+
+
+<hr>
+
+
+<div class="card">
+
+<h2>Identify Component (AI Demo)</h2>
+
+<input type="file" id="imageInput" accept="image/png,image/jpeg,image/jpg">
+
+<br><br>
+
+<button onclick="identifyComponent()">Identify</button>
+
+<div id="aiResult"></div>
+
+</div>
+
+
+<hr>
+
+
+<div class="card">
+
+<h2>Resistor Color Code Calculator</h2>
+
+<label>Band 1</label>
+<select id="band1">
+<option value="0">Black</option>
+<option value="1">Brown</option>
+<option value="2">Red</option>
+<option value="3">Orange</option>
+<option value="4">Yellow</option>
+</select>
+
+<label>Band 2</label>
+<select id="band2">
+<option value="0">Black</option>
+<option value="1">Brown</option>
+<option value="2">Red</option>
+<option value="3">Orange</option>
+<option value="4">Yellow</option>
+</select>
+
+<label>Multiplier</label>
+<select id="multiplier">
+<option value="1">Black ×1</option>
+<option value="10">Brown ×10</option>
+<option value="100">Red ×100</option>
+<option value="1000">Orange ×1K</option>
+</select>
+
+<br><br>
+
+<button onclick="calculateResistor()">Calculate</button>
+
+<h3 id="resistorResult"></h3>
+
+</div>
+
+
+<footer>
+
+<p>Smart Electronics Lab Assistant | InnovateHER Ideathon</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

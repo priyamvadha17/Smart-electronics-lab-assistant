@@ -1,0 +1,128 @@
+body{
+font-family:'Segoe UI',sans-serif;
+margin:0;
+padding:0;
+text-align:center;
+color:#333;
+
+/* Blue gradient + circuit pattern */
+background-image:
+url("https://www.transparenttextures.com/patterns/circuit-board.png"),
+linear-gradient(135deg,#0f4c81,#3a86ff);
+
+background-blend-mode:overlay;
+animation:moveBackground 25s linear infinite;
+}
+
+/* Background animation */
+
+@keyframes moveBackground{
+
+0%{
+background-position:0 0;
+}
+
+100%{
+background-position:1000px 1000px;
+}
+
+}
+
+/* Header */
+
+.header{
+background:white;
+padding:20px;
+box-shadow:0 3px 8px rgba(0,0,0,0.15);
+}
+
+.logo{
+width:70px;
+margin-bottom:10px;
+}
+
+h1{
+margin:5px;
+color:#0f4c81;
+}
+
+.subtitle{
+color:#555;
+}
+
+/* Cards */
+
+.card{
+background:white;
+padding:25px;
+margin:25px auto;
+width:420px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+transition:transform 0.2s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* Scanner */
+
+#reader{
+margin:auto;
+border-radius:12px;
+overflow:hidden;
+}
+
+/* Buttons */
+
+button{
+padding:10px 18px;
+background:#1e6dfb;
+color:white;
+border:none;
+border-radius:8px;
+font-size:15px;
+cursor:pointer;
+transition:0.2s;
+}
+
+button:hover{
+background:#0f4cdb;
+transform:scale(1.05);
+}
+
+/* Inputs */
+
+select,input{
+padding:8px;
+border-radius:6px;
+border:1px solid #ccc;
+margin:5px;
+}
+
+/* Images */
+
+img{
+border-radius:10px;
+margin:10px 0;
+max-width:100%;
+}
+
+/* Divider */
+
+hr{
+width:60%;
+border:none;
+height:1px;
+background:#ddd;
+margin:30px auto;
+}
+
+/* Footer */
+
+footer{
+margin-top:40px;
+color:white;
+padding:20px;
+}

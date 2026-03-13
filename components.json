@@ -1,0 +1,214 @@
+{
+"resistor":{
+"name":"Resistor",
+"image":"https://upload.wikimedia.org/wikipedia/commons/3/3b/Resistor.jpg",
+"functions":[
+"Limits current flow in a circuit",
+"Protects sensitive components",
+"Used for voltage division"
+],
+"applications":[
+"LED circuits",
+"Voltage divider circuits",
+"Current limiting in electronics"
+]
+},
+
+"capacitor":{
+"name":"Capacitor",
+"image":"https://upload.wikimedia.org/wikipedia/commons/6/6c/Capacitors.jpg",
+"functions":[
+"Stores electrical energy temporarily",
+"Smooths voltage fluctuations",
+"Filters signals in circuits"
+],
+"applications":[
+"Power supply filtering",
+"Timing circuits",
+"Audio signal filtering"
+]
+},
+
+"led":{
+"name":"Light Emitting Diode (LED)",
+"image":"https://upload.wikimedia.org/wikipedia/commons/0/05/Red_LED.jpg",
+"functions":[
+"Emits light when current flows",
+"Works as an indicator light",
+"Consumes very little power"
+],
+"applications":[
+"Indicators in devices",
+"Display panels",
+"Lighting systems"
+]
+},
+
+"diode":{
+"name":"Diode",
+"image":"https://upload.wikimedia.org/wikipedia/commons/6/6e/Diode.jpg",
+"functions":[
+"Allows current to flow in one direction",
+"Prevents reverse current",
+"Used for rectification"
+],
+"applications":[
+"AC to DC converters",
+"Protection circuits",
+"Voltage regulation"
+]
+},
+
+"transistor":{
+"name":"Transistor",
+"image":"https://upload.wikimedia.org/wikipedia/commons/1/1e/Transistor-photo.jpg",
+"functions":[
+"Acts as a switch",
+"Amplifies electrical signals",
+"Controls current flow"
+],
+"applications":[
+"Amplifiers",
+"Digital logic circuits",
+"Switching circuits"
+]
+},
+
+"opamp":{
+"name":"Operational Amplifier (Op-Amp)",
+"image":"https://upload.wikimedia.org/wikipedia/commons/0/02/LM741CN.jpg",
+"functions":[
+"Amplifies voltage signals",
+"Performs mathematical operations",
+"Used in analog signal processing"
+],
+"applications":[
+"Audio amplifiers",
+"Signal conditioning",
+"Comparators"
+]
+},
+
+"timer555":{
+"name":"555 Timer IC",
+"image":"https://upload.wikimedia.org/wikipedia/commons/4/45/NE555.jpg",
+"functions":[
+"Generates precise timing pulses",
+"Works as oscillator",
+"Used for delay circuits"
+],
+"applications":[
+"Blinking LEDs",
+"Pulse generation",
+"Timers",
+"Clock circuits"
+],
+"pins":[
+"Pin 1 – Ground",
+"Pin 2 – Trigger",
+"Pin 3 – Output",
+"Pin 4 – Reset",
+"Pin 5 – Control Voltage",
+"Pin 6 – Threshold",
+"Pin 7 – Discharge",
+"Pin 8 – VCC"
+]
+},
+
+"arduino":{
+"name":"Arduino Uno",
+"image":"https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg",
+"pinDiagram":"https://upload.wikimedia.org/wikipedia/commons/6/6f/Arduino_Uno_R3_Pinout.png",
+"functions":[
+"Microcontroller development board",
+"Used for rapid electronics prototyping",
+"Supports many sensors and modules"
+],
+"applications":[
+"Robotics",
+"Home automation",
+"IoT systems",
+"Embedded projects"
+],
+"pins":[
+"Digital Pins 0–13 – Digital input/output",
+"Analog Pins A0–A5 – Analog input",
+"PWM Pins – Analog output using PWM",
+"Power Pins – 3.3V, 5V, GND",
+"ATmega328P – Main microcontroller chip"
+]
+},
+
+"ultrasonic":{
+"name":"Ultrasonic Sensor (HC-SR04)",
+"image":"https://upload.wikimedia.org/wikipedia/commons/5/5a/HCSR04.jpg",
+"functions":[
+"Measures distance using sound waves",
+"Sends ultrasonic pulses and receives echo"
+],
+"applications":[
+"Obstacle detection",
+"Robotics navigation",
+"Distance measurement"
+],
+"pins":[
+"VCC – Power supply",
+"GND – Ground",
+"Trigger – Sends ultrasonic pulse",
+"Echo – Receives reflected signal"
+]
+},
+
+"ldr":{
+"name":"LDR Sensor",
+"image":"https://upload.wikimedia.org/wikipedia/commons/5/53/Photoresistor.jpg",
+"functions":[
+"Detects light intensity",
+"Resistance changes with light"
+],
+"applications":[
+"Automatic street lights",
+"Light sensing circuits",
+"Brightness detection"
+]
+},
+
+"dht11":{
+"name":"DHT11 Temperature and Humidity Sensor",
+"image":"https://upload.wikimedia.org/wikipedia/commons/2/2c/DHT11.jpg",
+"functions":[
+"Measures temperature",
+"Measures humidity"
+],
+"applications":[
+"Weather monitoring",
+"Smart home systems",
+"IoT environmental sensors"
+],
+"pins":[
+"VCC – Power",
+"Data – Sensor output",
+"GND – Ground"
+]
+},
+
+"relay":{
+"name":"Relay Module",
+"image":"https://upload.wikimedia.org/wikipedia/commons/6/6e/Relay_module.jpg",
+"functions":[
+"Controls high voltage devices",
+"Works as electrically operated switch"
+],
+"applications":[
+"Home automation",
+"Motor control",
+"AC appliance control"
+],
+"pins":[
+"VCC – Power",
+"GND – Ground",
+"IN – Control signal"
+]
+}
+
+}
